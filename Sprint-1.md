@@ -65,5 +65,5 @@
 | **Issue**           |[#380 - edit button over delete button](https://github.com/memeLab/Jandig/issues/380) |   
 | **Pull Request**    | - |   
 | **O que foi feito** | Houve uma conversa com um dos responsáveis do projeto, aparentemente o erro já havia sido resolvido e está na branch devel |   
-| **Problemas**       | -  |  
+| **Problemas**       | Não foi possível trabalhar na issu, pois o problema aparenta já resolvido na branch devel do projeto, porém está presente em produção. Sendo assim, provavelmente será implantado futuramente. |  
 | **Solução**         | -  |
