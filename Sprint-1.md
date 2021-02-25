@@ -31,7 +31,7 @@
 | **Problemas**       | Não foi possível reproduzir o problema, conforme pode-se observar na conversa da issue. O problema aparenta estar relacionado ao modo escuro do próprio aparelho celular (não do browser)  |  
 | **Solução**         | - | 
 
-## Marcos e Ernado
+## Marcos e Ernando
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
