@@ -4,12 +4,12 @@
 
 # Participantes
 
-* Gabriel Davi 170010341
-* Marcos Vinícius Rodrigues da Conceição 170150747
-* Welison Lucas Almeida Regis 170024121
-* Cauê Mateus Oliveira 140056068
-* Paulo Vitor Coelho da Rocha 170062465
-* Ernando da Silva Braga 160151732
+* Gabriel Davi - 170010341
+* Marcos Vinícius Rodrigues da Conceição - 170150747
+* Welison Lucas Almeida Regis - 170024121
+* Cauê Mateus Oliveira - 140056068
+* Paulo Vitor Coelho da Rocha - 170062465
+* Ernando da Silva Braga - 160151732
 
 # Equipe 
 
