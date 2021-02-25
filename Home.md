@@ -8,4 +8,4 @@
  - Paulo Vitor Coelho da Rocha [@PauloVitorRocha](https://github.com/PauloVitorRocha)
  - Ernando da Silva Braga [@ZarathosDeath](https://github.com/ZarathosDeath)
 
-Wiki destinada para rastro de planejamento das contribuições da equipe Janding da matéria de Gces. 
+Wiki destinada para rastro de planejamento das contribuições da equipe Janding referente a matéria de Gerência de Configuração e Evolução de Software. 
