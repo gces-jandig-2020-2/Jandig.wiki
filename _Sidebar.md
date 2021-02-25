@@ -1,3 +1,3 @@
 - [Home](https://github.com/gces-jandig-2020-2/Jandig/wiki)
 - Resumo das sprints
-  - [Sprint 1]()
+  - [Sprint 1](https://github.com/gces-jandig-2020-2/Jandig/wiki/Sprint-1)
