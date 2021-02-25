@@ -19,7 +19,7 @@
 |-----------------|---|
 | **Issue**           | [#374- Move SMTP credentials to external environment variable](https://github.com/memeLab/Jandig/issues/374)  |   
 | **Pull Request**    | [#382- Move SMTP credentials to external environment variable](https://github.com/memeLab/Jandig/pull/382)  |   
-| **O que foi feito** | O PR está em revisão. A dupla moveu algumas credenciais explícitas para variáveis de ambiente  |   
+| **O que foi feito** | O PR está em revisão. A dupla moveu algumas credenciais explícitas em código para variáveis de ambiente  |   
 | **Problemas**       | Nenhum.  |  
 | **Solução**         | Transferência das variáveis de ambiente para os arquivos de .dev_deploy, .prod_deploy, .staging_deploy | 
 
