@@ -56,7 +56,7 @@
 |-----------------|---|
 | **Issue**           | [#373 - Change the object position form field UI from number input to sliders](https://github.com/memeLab/Jandig/issues/373)  |   
 | **Pull Request**    | [#388 - object position slider](https://github.com/memeLab/Jandig/pull/388) |   
-| **O que foi feito** | A entrada para a posição do objeto, valores horizontais e verticais, foram aprimorados em um componente deslizante de intervalo com valores visuais |   
+| **O que foi feito** | A entrada para a posição do objeto, valores horizontal e vertical, foram aprimorados em um componente deslizante com representação visual dos valores |   
 | **Problemas**       | -|  
 | **Solução**         | Criação de um novo componente de ajuste de escala que se move a medida que o usuário desliza o input |
 
@@ -64,6 +64,6 @@
 |-----------------|---|
 | **Issue**           |[#375 - Create new Issue Templates ](https://github.com/memeLab/Jandig/issues/375) |   
 | **Pull Request**    | [#385 - Add new issue template to feature request ](https://github.com/memeLab/Jandig/pull/385) |   
-| **O que foi feito** | Adicionado um novo template para as issues para requisições de feature |   
+| **O que foi feito** | Adicionado um novo template de issues para requisições de feature |   
 | **Problemas**       | - |  
 | **Solução**         | Adição de uma nova descrição de template baseado em projetos open source |
