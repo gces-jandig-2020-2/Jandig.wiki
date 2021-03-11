@@ -26,7 +26,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#338- Wrong message appears in Collection when you have an empty database](https://github.com/memeLab/Jandig/issues/338)  |   
-| **Pull Request**    | [#386- Changing the 'no collection' message](https://github.com/memeLab/Jandig/pull/386)|   
+| **Pull Request**    | [#386- 338-Changing the 'no collection' message](https://github.com/memeLab/Jandig/pull/386)|   
 | **O que foi feito** | Alteração da mensagem de erro para a correspondente ao estado correto do banco de dados.  |   
 | **Problemas**       | -  |  
 | **Solução**         | Alteração da mensagem de erro de "This element isn't being used yet. :(" para "We found no content on your Collection, try uploading an object." | 
