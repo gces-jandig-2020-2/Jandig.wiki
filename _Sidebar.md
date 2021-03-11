@@ -2,3 +2,4 @@
 - [Metodologia](https://github.com/gces-jandig-2020-2/Jandig/wiki/Metodologia)
 - Sprints
   - [Sprint 1](https://github.com/gces-jandig-2020-2/Jandig/wiki/Sprint-1)
+  - [Sprint 2](https://github.com/gces-jandig-2020-2/Jandig/wiki/Sprint-2)
