@@ -46,7 +46,7 @@
 | **Issue**           | [#291- create robots.txt](https://github.com/memeLab/Jandig/issues/291)  |   
 | **Pull Request**    | [#390 - 291-robots.txt](https://github.com/memeLab/Jandig/pull/390) |   
 | **O que foi feito** | Criação do arquivo robots.txt para que os "robôs" buscadores(Google, Bing, etc...) tenham referência de busca do que pode ou não ser apresentados como resultado das suas buscas.  |   
-| **Problemas**       | A principio, entender a finalidade e funcionamento do arquivo robots.txt |  
+| **Problemas**       | A princípio, entender a finalidade e funcionamento do arquivo robots.txt |  
 | **Solução**         | Criação do arquivo junto aos templates e mapeamento da rota para acesso dos buscadores | 
  
 
