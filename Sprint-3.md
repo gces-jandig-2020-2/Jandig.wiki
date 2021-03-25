@@ -53,6 +53,16 @@
 | **Problemas**       | -|  
 | **Solução**         | Após review dos mantenedores foi dado a dica de utilizar uma nova forma para tradução sem precisar criar novos métodos .js |
 
+## Ernando e Welison
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#373 - Change the object position form field UI from number input to sliders](https://github.com/memeLab/Jandig/issues/373)  |   
+| **Pull Request**    | [#388 - object position slider](https://github.com/memeLab/Jandig/pull/388) |   
+| **O que foi feito** | Melhorias no pull request de acordo com o que foi solicitado na revisão de código. Adicionou-se legendas e melhorias de estilo na referida tarefa. |   
+| **Problemas**       | - |  
+| **Solução**         | Solução	Adição de legendas para melhorar usabilidade na seleção de offsets dos objetos e marcadores |
+
 ## Gabriel Davi, Marcos Rodrigues e Welison Regis
 
 |  Atividade  |  Descrição |   
