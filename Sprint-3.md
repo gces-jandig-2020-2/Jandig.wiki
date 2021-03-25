@@ -43,15 +43,15 @@
 | **Problemas**       | Corrigidos de acordo com o pedido do mantenedor. |  
 | **Solução**         | Exclusão do arquivo robots.txt do repositório. | 
 
-## Welison e Ernando
+## Marcos e Ernando
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | [#373 - Change the object position form field UI from number input to sliders](https://github.com/memeLab/Jandig/issues/373)  |   
-| **Pull Request**    | [#388 - object position slider](https://github.com/memeLab/Jandig/pull/388) |   
-| **O que foi feito** | Melhorias no pull request de acordo com o que foi solicitado na revisão de código. Adicionou-se legendas e melhorias de estilo na referida tarefa. |   
+| **Issue**           | [#378 - Invalid exhibit's url error text not included in translation](https://github.com/memeLab/Jandig/issues/378)  |   
+| **Pull Request**    | [#381 - Exhibit url error translation](https://github.com/memeLab/Jandig/pull/381) |   
+| **O que foi feito** | Melhoria no código para torná-lo mais limpo. |   
 | **Problemas**       | -|  
-| **Solução**         | Adição de legendas para melhorar usabilidade na seleção de offsets dos objetos e marcadores |
+| **Solução**         | Após review dos mantenedores foi dado a dica de utilizar uma nova forma para tradução sem precisar criar novos métodos .js |
 
 ## Gabriel Davi, Marcos Rodrigues e Welison Regis
 
