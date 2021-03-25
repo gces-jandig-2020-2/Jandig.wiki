@@ -38,7 +38,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#291 - Create robots](https://github.com/memeLab/Jandig/pull/390)  |   
-| **Pull Request**    | https://github.com/memeLab/Jandig/pull/395 |   
+| **Pull Request**    | [#390 - Create robots](https://github.com/memeLab/Jandig/pull/390) |   
 | **O que foi feito** | Correção de redundância na criação do arquivo robots.txt |   
 | **Problemas**       | Corrigidos de acordo com o pedido do mantenedor. |  
 | **Solução**         | Exclusão do arquivo robots.txt do repositório. | 
