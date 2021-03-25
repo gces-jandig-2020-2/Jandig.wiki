@@ -27,7 +27,7 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | [#377 - Form fields moving](https://github.com/memeLab/Jandig/issues/392)  |   
+| **Issue**           | [#377 - Form fields moving](https://github.com/memeLab/Jandig/issues/377)  |   
 | **Pull Request**    | [#389 - Form fields moving](https://github.com/memeLab/Jandig/pull/389) |   
 | **O que foi feito** | Correção do que foi dado como feedback pelo Pablo na revisão do PR. Adição de traduções para as mensagens mostradas ao usuário. |   
 | **Problemas**       | - |  
@@ -37,7 +37,7 @@
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | [#291 - Create robots](https://github.com/memeLab/Jandig/pull/390)  |   
+| **Issue**           | [#291 - Create robots](https://github.com/memeLab/Jandig/issues/291)  |   
 | **Pull Request**    | [#390 - Create robots](https://github.com/memeLab/Jandig/pull/390) |   
 | **O que foi feito** | Correção de redundância na criação do arquivo robots.txt |   
 | **Problemas**       | Corrigidos de acordo com o pedido do mantenedor. |  
