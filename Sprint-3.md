@@ -18,7 +18,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#392 - Titles on django admin](https://github.com/memeLab/Jandig/issues/392)  |   
-| **Pull Request**    | https://github.com/memeLab/Jandig/pull/394 |   
+| **Pull Request**    | [#394 - Titles on django admin](https://github.com/memeLab/Jandig/pull/394) |   
 | **O que foi feito** | Títulos de objetos de artworks e perfis agora aparecem como solicitado na issue  |   
 | **Problemas**       | - |  
 | **Solução**         | Adicionada a função que faz a apresentação do nome dos objetos |
