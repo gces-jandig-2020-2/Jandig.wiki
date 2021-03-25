@@ -50,5 +50,5 @@
 | **Issue**           | [#376 - Create profile page](https://github.com/memeLab/Jandig/issues/376)  |   
 | **Pull Request**    |  |   
 | **O que foi feito** | Criação de página para visualização de exibições, obras de arte, marcadores e objetos de outros usuários |   
-| **Problemas**       | Issue subestimada (falta apresentar dados do usuário para completá-la)  |  
-| **Solução**         | Para solucionar o problema, adicionou-se uma rota para visualização de informações de perfil de dado usuário ao clicar no seu nome de usuário | 
+| **Problemas**       | Issue subestimada (falta apresentar dados do usuário para completar a issue)  |  
+| **Solução**         | Para solucionar o problema, adicionou-se uma rota para visualização de informações de perfil de dado usuário ao clicar em seu nome | 
