@@ -7,21 +7,48 @@
 * Gabriel Davi - 170010341
 * Marcos Vinícius Rodrigues da Conceição - 170150747
 * Welison Lucas Almeida Regis - 170024121
-* Cauê Mateus Oliveira - 140056068
+* ~~Cauê Mateus Oliveira - 140056068~~ (trancamento)
 * Paulo Vitor Coelho da Rocha - 170062465
 * Ernando da Silva Braga - 160151732
 
 # Equipe 
 
-## 
-
-## Gabriel Davi e Marcos Vinícius Rodrigues
+## Paulo Vitor e Ernando Braga
 
 |  Atividade  |  Descrição |   
 |-----------------|---|
-| **Issue**           | [#307- Have a specific page for editing content ](https://github.com/memeLab/Jandig/issues/307)  |   
-| **Pull Request**    | [#387- 307 - Creation edition page of artwork](https://github.com/memeLab/Jandig/pull/387) |   
-| **O que foi feito** | Criação de páginas separadas para edição de objetos |   
-| **Problemas**       | -  |  
-| **Solução**         | Para solucionar o problema, foram criados 2 novas views artwork-edit e exibhit-edit.  | 
+| **Issue**           | [#392 - Titles on django admin](https://github.com/memeLab/Jandig/issues/392)  |   
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/394 |   
+| **O que foi feito** | Títulos de objetos de artworks e perfis agora aparecem como solicitado na issue  |   
+| **Problemas**       | - |  
+| **Solução**         | Adicionada a função que faz a apresentação do nome dos objetos |
 
+## Paulo Vitor e Ernando Braga
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#377 - Form fields moving](https://github.com/memeLab/Jandig/issues/392)  |   
+| **Pull Request**    | https://github.com/memeLab/Jandig/pull/389 |   
+| **O que foi feito** | Correção do que foi dado como feedback pelo Pablo na revisão do PR. Adição de traduções para as mensagens mostradas ao usuário. |   
+| **Problemas**       | - |  
+| **Solução**         | Para solucionar o problema, adicionou-se traduções no arquivo de tradução do próprio Django | 
+
+## Welison e Ernando
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#373 - Change the object position form field UI from number input to sliders](https://github.com/memeLab/Jandig/issues/373)  |   
+| **Pull Request**    | [#388 - object position slider](https://github.com/memeLab/Jandig/pull/388) |   
+| **O que foi feito** | Melhorias no pull request de acordo com o que foi solicitado na revisão de código. Adicionou-se legendas e melhorias de estilo na referida tarefa. |   
+| **Problemas**       | -|  
+| **Solução**         | Adição de legendas para melhorar usabilidade na seleção de offsets dos objetos e marcadores |
+
+## Gabriel Davi, Marcos Rodrigues e Welison Regis
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#376 - Create profile page](https://github.com/memeLab/Jandig/issues/376)  |   
+| **Pull Request**    |  |   
+| **O que foi feito** | Criação de página para visualização de exibições, obras de arte, marcadores e objetos de outros usuários |   
+| **Problemas**       | Issue subestimada (falta apresentar dados do usuário para completá-la)  |  
+| **Solução**         | Para solucionar o problema, adicionou-se uma rota para visualização de informações de perfil de dado usuário ao clicar no seu nome de usuário | 
