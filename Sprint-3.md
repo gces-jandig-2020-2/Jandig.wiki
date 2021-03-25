@@ -28,7 +28,7 @@
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#377 - Form fields moving](https://github.com/memeLab/Jandig/issues/392)  |   
-| **Pull Request**    | https://github.com/memeLab/Jandig/pull/389 |   
+| **Pull Request**    | [#389 - Form fields moving](https://github.com/memeLab/Jandig/pull/389) |   
 | **O que foi feito** | Correção do que foi dado como feedback pelo Pablo na revisão do PR. Adição de traduções para as mensagens mostradas ao usuário. |   
 | **Problemas**       | - |  
 | **Solução**         | Para solucionar o problema, adicionou-se traduções no arquivo de tradução do próprio Django | 
