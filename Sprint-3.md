@@ -33,6 +33,16 @@
 | **Problemas**       | - |  
 | **Solução**         | Para solucionar o problema, adicionou-se traduções no arquivo de tradução do próprio Django | 
 
+## Gabriel Davi, Marcos Rodrigues
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#376 - Create robots](https://github.com/memeLab/Jandig/pull/390)  |   
+| **Pull Request**    |  |   
+| **O que foi feito** | Correção de redundância na criação do arquivo robots.txt |   
+| **Problemas**       | Corrigidos de acordo com o pedido do mantenedor. |  
+| **Solução**         | Exclusão do arquivo robots.txt do repositório. | 
+
 ## Welison e Ernando
 
 |  Atividade  |  Descrição |   
