@@ -11,7 +11,7 @@
 * Welison Lucas Almeida Regis - 170024121
 * ~~Cauê Mateus Oliveira - 140056068~~ (trancamento)
 
-# Equipe 
+# Equipe
 
 ## Welison
 
@@ -31,4 +31,14 @@
 | **Pull Request**    | [#405 - Fix unavailable local smtp envs](https://github.com/memeLab/Jandig/pull/405) |   
 | **O que foi feito** | As variáveis locais de ambiente de envio de e-mail (SMTP) não estavam sendo carregadas pela aplicação. Assim, foi incluída todas as variáveis ​​SMTP (servidor, porta, e-mail, senha) em `.envs`, além de passar a utilizá-las na aplicação.  |   
 | **Problemas**       | - |  
-| **Solução**         | Criação de variáveis de ambiente de e-mail (SMTP), inclusão de variáveis de ambiente no arquivo `docker-compose.yml` e refatoração de código para trabalhar com as envs |
+| **Solução**         | Criação de variáveis de ambiente de e-mail (SMTP), inclusão de variáveis de ambiente no arquivo `docker-compose.yml` e refatoração de código para trabalhar com as _envs_ |
+
+## Welison
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#400 - Password recovery not working properly in jandig.app and dev.jandig.app](https://github.com/memeLab/Jandig/issues/400)  |
+| **Pull Request**    | [Password recovery not working properly in jandig.app and dev.jandig.app](https://github.com/memeLab/Jandig/issues/400) |   
+| **O que foi feito** | Como o problema é causado pela inadequação na configuração das variáveis de ambiente em ambiente de produção, listei na _issue_ as possíveis causas desse problema estar ocorrendo para que alguém que tenha acesso aos ambientes possa verificar a situação |   
+| **Problemas**       | - |  
+| **Solução**         | Pesquisa e diagnóstico dos possíveis problemas que podem estar ocorrendo em ambiente de produção, além de validação das sugestões em ambiente local |
