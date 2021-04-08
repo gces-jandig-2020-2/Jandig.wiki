@@ -11,13 +11,14 @@
 * Welison Lucas Almeida Regis - 170024121
 * ~~Cauê Mateus Oliveira - 140056068~~ (trancamento)
 
+
+# Equipe
+
 Para a criação das issues e consequentemente os pull requests foi utilizada a ferramenta SonarQube, que é uma ferramenta de análise de código estático que aponta possíveis fontes de bugs, mal cheiros de código e também vulnerabilidades de segurança.
 
 Imagem da análise realizada:
 ![Análise](https://uploaddeimagens.com.br/images/003/187/204/original/2b203aa8-e92a-4889-8b97-dcf108516ca4.jpeg?1617899557)
 <br/>
-
-# Equipe
 
 ## Welison
 
