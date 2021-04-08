@@ -21,4 +21,4 @@
 | **Pull Request**    | [#412 - Refactor and improve jandig artwork pages](https://github.com/memeLab/Jandig/pull/412) |   
 | **O que foi feito** | Remove código não utilizado, melhora a legibilidade do código, remove estruturas duplicadas (arquivos, funções e outros), corrige validações de campos e atualiza traduções dos arquivos referentes às obras de artes.  |   
 | **Problemas**       | - |  
-| **Solução**         | TODO |
+| **Solução**         | Evitar duplicações de arquivos, funções, variáveis entre outros com base no princípio DRY (Don't Repeat Yourself); Refatoração de código em diversos pontos (recurso não utilizado, nome de variáveis e funções, reestruturação de funções etc.) para melhoria de legibilidade com base nos princípios do CLEAN CODE; Reestruturação das implementações nos arquivos de obras de arte (_artworks_) com base nos princípios do SOLID |
