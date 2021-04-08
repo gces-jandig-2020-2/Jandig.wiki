@@ -22,3 +22,13 @@
 | **O que foi feito** | Remove código não utilizado, melhora a legibilidade do código, remove estruturas duplicadas (arquivos, funções e outros), corrige validações de campos e atualiza traduções dos arquivos referentes às obras de artes.  |   
 | **Problemas**       | - |  
 | **Solução**         | Evitar duplicações de arquivos, funções, variáveis entre outros com base no princípio DRY (Don't Repeat Yourself); Refatoração de código em diversos pontos (recurso não utilizado, nome de variáveis e funções, reestruturação de funções etc.) para melhoria de legibilidade com base nos princípios do CLEAN CODE; Reestruturação das implementações nos arquivos de obras de arte (_artworks_) com base nos princípios do SOLID |
+
+## Welison
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#398 - SMTP credentials not avaliable in local enviroment](https://github.com/memeLab/Jandig/issues/398)  |
+| **Pull Request**    | [#405 - Fix unavailable local smtp envs](https://github.com/memeLab/Jandig/pull/405) |   
+| **O que foi feito** | As variáveis locais de ambiente de envio de e-mail (SMTP) não estavam sendo carregadas pela aplicação. Assim, foi incluída todas as variáveis ​​SMTP (servidor, porta, e-mail, senha) em `.envs`, além de passar a utilizá-las na aplicação.  |   
+| **Problemas**       | - |  
+| **Solução**         | Criação de variáveis de ambiente de e-mail (SMTP), inclusão de variáveis de ambiente no arquivo `docker-compose.yml` e refatoração de código para trabalhar com as envs |
