@@ -94,3 +94,13 @@ Imagem da análise realizada:
 | **O que foi feito** | Renomeação de variáveis que utilizam nome de métodos embutidos do python |   
 | **Problemas**       | Shadowing de uma builtin torna o código mais difícil de ler e de manter, além disso também pode ser uma fonte de bugs já que pode ser as builtins podem ser referenciadas por acaso. |  
 | **Solução**         | As variáveis que possuíam esse problema foram renomeadas para que não ocorra esse efeito. |
+
+## Gabriel Davi, Marcos Rodrigues e Welison Regis
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#376 - Create profile page](https://github.com/memeLab/Jandig/issues/376)  |   
+| **Pull Request**    | [#395 - Create profile page](https://github.com/memeLab/Jandig/pull/395)|   
+| **O que foi feito** | Criação de página para visualização de exibições, obras de arte, marcadores e objetos de outros usuários |   
+| **Problemas**       | - |  
+| **Solução**         | Para solucionar o problema, adicionou-se uma rota para visualização de informações de perfil de dado usuário ao clicar em seu nome | 
