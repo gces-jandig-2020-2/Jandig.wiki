@@ -42,3 +42,21 @@
 | **O que foi feito** | Como o problema é causado pela inadequação na configuração das variáveis de ambiente em produção, listei na _issue_ as possíveis causas desse problema estar ocorrendo para que alguém que tenha acesso aos ambientes possa verificar a situação |   
 | **Problemas**       | - |  
 | **Solução**         | Pesquisa e diagnóstico dos possíveis problemas que podem estar ocorrendo em ambiente de produção, além de validação das sugestões em ambiente local |
+
+## Gabriel
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#410](https://github.com/memeLab/Jandig/issues/410)  |
+| **Pull Request**    | [[REVIEW] Replace some magic numbers](https://github.com/memeLab/Jandig/pull/411) |   
+| **O que foi feito** | Melhora na legibilidade do código dando sentido a números usados para controle de de tabs |   
+| **Problemas**       | - |  
+| **Solução**         | Cada número representava uma tab, então criei uma variável para guardar cada valor com o nome da tab correspondente |
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#407](https://github.com/memeLab/Jandig/issues/407)  |
+| **Pull Request**    | [#407 - remove console.logs](https://github.com/memeLab/Jandig/pull/409) |   
+| **O que foi feito** | Melhoria no debug da aplicação  |   
+| **Problemas**       | - |  
+| **Solução**         | Remoção de console.logs que eram utiliazados para debugar o código |
