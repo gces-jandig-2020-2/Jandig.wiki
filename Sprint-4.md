@@ -39,6 +39,6 @@
 |-----------------|---|
 | **Issue**           | [#400 - Password recovery not working properly in jandig.app and dev.jandig.app](https://github.com/memeLab/Jandig/issues/400)  |
 | **Pull Request**    | [Password recovery not working properly in jandig.app and dev.jandig.app](https://github.com/memeLab/Jandig/issues/400) |   
-| **O que foi feito** | Como o problema é causado pela inadequação na configuração das variáveis de ambiente em ambiente de produção, listei na _issue_ as possíveis causas desse problema estar ocorrendo para que alguém que tenha acesso aos ambientes possa verificar a situação |   
+| **O que foi feito** | Como o problema é causado pela inadequação na configuração das variáveis de ambiente em produção, listei na _issue_ as possíveis causas desse problema estar ocorrendo para que alguém que tenha acesso aos ambientes possa verificar a situação |   
 | **Problemas**       | - |  
 | **Solução**         | Pesquisa e diagnóstico dos possíveis problemas que podem estar ocorrendo em ambiente de produção, além de validação das sugestões em ambiente local |
