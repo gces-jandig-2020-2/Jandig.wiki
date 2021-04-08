@@ -1,3 +1,4 @@
+
 # Data
 
 * **25/03/2021** a **08/04/2021**
@@ -59,4 +60,37 @@
 | **Pull Request**    | [#407 - remove console.logs](https://github.com/memeLab/Jandig/pull/409) |   
 | **O que foi feito** | Melhoria no debug da aplicação  |   
 | **Problemas**       | - |  
-| **Solução**         | Remoção de console.logs que eram utiliazados para debugar o código |
+| **Solução**         | Remoção de console.logs que eram utilizados para debugar o código |
+
+## Paulo Vítor
+Para a criação das issues e consequentemente os pull requests foi utilizada a ferramenta SonarQube, que é uma ferramenta de análise de código estático que aponta possíveis fontes de bugs, mal cheiros de código e também vulnerabilidades de segurança.
+
+Imagem da análise realizada:
+
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [# 396 - response used before defined](https://github.com/memeLab/Jandig/issues/396)  |
+| **Pull Request**    | [# 397 - response used before defined](https://github.com/memeLab/Jandig/pull/397) |   
+| **O que foi feito** | Correções no script de testes |   
+| **Problemas**       | - |  
+| **Solução**         | Foi trocada a ordem das linhas para evitar o uso da variável antes de defini-la |
+<br/>
+
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [# 399 - using http without decorators](https://github.com/memeLab/Jandig/issues/396)  |
+| **Pull Request**    | [# 402 - using http without decorators](https://github.com/memeLab/Jandig/pull/397) |   
+| **O que foi feito** | Adição dos decoradores nos métodos |   
+| **Problemas**       | - |  
+| **Solução**         | Foi adicionado um novo import nos arquivos views.py para os decoradores  (from django.views.decorators.http import require_http_methods) e também foi adicionado os decoradores em funções que usam estritamente o método GET para evitar. |
+<br/>
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [# 403 - variables shadowing builtins](https://github.com/memeLab/Jandig/issues/403)  |
+| **Pull Request**    | [# 404 - variables shadowing builtins](https://github.com/memeLab/Jandig/pull/404) |   
+| **O que foi feito** | Renomeação de variáveis que utilizam nome de métodos embutidos do python |   
+| **Problemas**       | Shadowing de uma builtin torna o código mais difícil de ler e de manter, além disso também pode ser uma fonte de bugs já que pode ser as builtins podem ser referenciadas por acaso. |  
+| **Solução**         | As variáveis que possuíam esse problema foram renomeadas para que não ocorra esse efeito. |
