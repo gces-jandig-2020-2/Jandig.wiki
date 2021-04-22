@@ -24,3 +24,13 @@
 | **Problemas**       | - |  
 | **Solução**         | Aumentado o tamanho da fonte por meio do cabeçalho "\<h4>" e trocada a cor da mensagem para parecer um erro. |
 <br/>
+
+## Welison Almeida
+
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [# 391 - Issue template for Code Improvement requests](https://github.com/memeLab/Jandig/issues/391)  |
+| **Pull Request**    | [# 415 - Issue template to refactoring proposal](https://github.com/memeLab/Jandig/pull/415) |   
+| **O que foi feito** | Adicionado um novo _template_ de _issue_ para pedidos de refatoração de código |   
+| **Problemas**       | - |  
+| **Solução**         | Criação de template para pedidos de refatoração de código com base nos padrões das comunidades de software livre |
