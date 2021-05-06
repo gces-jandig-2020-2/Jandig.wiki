@@ -21,3 +21,11 @@
 | **Problemas**       | Nenhum.  |  
 | **Solução**         | no input, incluímos o atributo accept="image/* e nos botões, colocamos uma classe "button" que possui a estilização de cursor: pointer | 
 
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#420 - image preview](https://github.com/memeLab/Jandig/issues/420)  |   
+| **Pull Request**    | [#421 - Image preview on file upload](https://github.com/memeLab/Jandig/pull/421)  |   
+| **O que foi feito** | tratamos o preview para mostrar somente uma imagem por vez e adicionamos um botão para excluir  |   
+| **Problemas**       | Nenhum.  |  
+| **Solução**         | checar se já tem preview na tela, se sim excluir e adicionar um novo. Inclusão de um icone de apagar para o preview | 
+
