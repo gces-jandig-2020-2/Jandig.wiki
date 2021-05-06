@@ -29,3 +29,12 @@
 | **Problemas**       | Nenhum.  |  
 | **Solução**         | checar se já tem preview na tela, se sim excluir e adicionar um novo. Inclusão de um icone de apagar para o preview | 
 
+## Welison Regis e Paulo Vítor
+|  Atividade  |  Descrição |   
+|-----------------|---|
+| **Issue**           | [#416 - Vulnerability problem in password recovery](https://github.com/memeLab/Jandig/issues/416)  |   
+| **Pull Request**    | [#417 - Fix hash vulnerability when generating password recovery](https://github.com/memeLab/Jandig/pull/417)  |   
+| **O que foi feito** | Foi adicionado um novo atributo aleatório na hora de gerar a hash e foi trocado a função hash MD5 por SHA256 em busca de maior segurança  |   
+| **Problemas**       | Nenhum.  |  
+| **Solução**         | Trocar MD5 por SHA256 e adicionar atributo aleatório a hash de entrada | 
+
