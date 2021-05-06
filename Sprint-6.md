@@ -34,7 +34,7 @@
 |-----------------|---|
 | **Issue**           | [#416 - Vulnerability problem in password recovery](https://github.com/memeLab/Jandig/issues/416)  |   
 | **Pull Request**    | [#417 - Fix hash vulnerability when generating password recovery](https://github.com/memeLab/Jandig/pull/417)  |   
-| **O que foi feito** | Foi adicionado um novo atributo aleatório na hora de gerar a hash e foi trocado a função hash MD5 por SHA256 em busca de maior segurança  |   
+| **O que foi feito** | Foi adicionado um novo atributo aleatório gerado pela biblioteca secrets do python na hora de criar a hash e foi trocado a função hash MD5 por SHA256 em busca de maior segurança  |   
 | **Problemas**       | Nenhum.  |  
 | **Solução**         | Trocar MD5 por SHA256 e adicionar atributo aleatório a hash de entrada | 
 
