@@ -29,7 +29,7 @@
 | **Problemas**       | Nenhum.  |  
 | **Solução**         | checar se já tem preview na tela, se sim excluir e adicionar um novo. Inclusão de um icone de apagar para o preview | 
 
-## Welison Regis e Paulo Vítor
+## Welison Almeida e Paulo Vítor
 |  Atividade  |  Descrição |   
 |-----------------|---|
 | **Issue**           | [#416 - Vulnerability problem in password recovery](https://github.com/memeLab/Jandig/issues/416)  |   
