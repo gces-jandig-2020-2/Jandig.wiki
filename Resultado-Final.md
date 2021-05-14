@@ -3,7 +3,7 @@
 ## Commits da sprint 1
 
 | Nome | Commit individual | Commit Pareamento | PR's abertos | PR's aceitos | 
-| :---: | :---: | :--: | :--: | :--: | :--: |
+| :---: | :---: | :--: | :--: | :--: |
 | Cauê | 0 | 0 | 0 | 0 |
 | Ernando | 0 | 2 | 2 | 0 |
 | Gabriel | 1 | 0 | 1 | 1 |
@@ -14,7 +14,7 @@
 ## Commits da sprint 2
 
 | Nome | Commit individual | Commit Pareamento  | PR's abertos | PR's aceitos | 
-| :---: | :---: | :--: | :--: | :--: | :--: |:--: |
+| :---: | :---: | :--: | :--: | :--: |
 | Cauê | 0 | 0 | 0 | 0 |
 | Ernando | 0 | 6 | 2 | 1 |
 | Gabriel | 1 | 4 | 2 | 1 |
@@ -25,7 +25,7 @@
 ## Commits da sprint 3
 
 | Nome | Commit individual | Commit Pareamento |  PR's abertos | PR's aceitos | 
-| :---: | :---: | :--: | :--: | :--: | :--: |:--: |
+| :---: | :---: | :--: | :--: | :--: |
 | Cauê | 0 | 0 | 0 | 0 |
 | Ernando | 0 | 4 | 4 | 0 |
 | Gabriel | 0 | 2 | 1 | 1 |
@@ -36,7 +36,7 @@
 ## Commits da sprint 4
 
 | Nome | Commit individual | Commit Pareamento  | PR's abertos | PR's aceitos | 
-| :---: | :--: | :--: | :--: | :--: |:--: |
+| :---: | :--: | :--: | :--: | :--: |
 | Cauê | 0 | 0 | 0 | 0 |
 | Ernando | 0 | 2 | 0 | 0 |
 | Gabriel | 2 | 0 | 2 | 0 |
@@ -47,7 +47,7 @@
 ## Commits da sprint 5
 
 | Nome | Commit individual | Commit Pareamento | PR's abertos | PR's aceitos | 
-| :---: | :--: | :--: | :--: | :--: |:--: |
+| :---: | :--: | :--: | :--: | :--: |
 | Cauê | 0 | 0 | 0 | 0 |
 | Ernando | 0 | 0 | 0 | 0 |
 | Gabriel | 0 | 0 | 0 | 0 |
@@ -58,7 +58,7 @@
 ## Commits da sprint 6
 
 | Nome | Commit individual | Commit Pareamento  | PR's abertos | PR's aceitos | 
-| :---: | :--: | :--: | :--: | :--: |:--: |
+| :---: | :--: | :--: | :--: | :--: |
 | Cauê | 0 | 0 | 0 | 0 |
 | Ernando | 0 | 0 | 0 | 0 |
 | Gabriel | 0 | 3 | 2 | 0 |
