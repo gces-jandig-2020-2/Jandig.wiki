@@ -1,4 +1,4 @@
-# Janding - Gerência de Configuração e Evolução de Software UnB - 2020.2
+# Jandig - Gerência de Configuração e Evolução de Software UnB - 2020.2
 
 ## Equipe
  - Gabriel Davi Silva Pereira [@gabrieldvpereira](https://github.com/GabrielDVpereira)
