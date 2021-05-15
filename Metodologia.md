@@ -8,7 +8,7 @@ Para este projeto, decidimos utilizar diferentes metodologias de forma híbrida,
     * Iterações: As sprints tem duração de duas semanas, planeja-se que as quartas tudo seja concluído para inicio de uma nova sprint. Assim, é feita uma nova reunião remota semanal as quintas para plajenar a próxima iteração. 
     * Sprint Planning: Durante a reunião semanal, há o planejamento das tarefas que serão feitas na próxima Sprint. É realizada por todos os membros, definindo as issues que serão resolvidas durante a nova sprint. 
     * Daily Meeting: A Daily é feita através de um grupo no Telegram em que um bot nos notifica de segunda a sábado às 22h. Ela tem como objetivo disseminar conhecimento sobre o que foi feito no dia anterior, identificar impedimentos e priorizar o trabalho a ser realizado no dia que se inicia.
-    * Sprint Review: : Durante a reunião semanal, o time debate sobre o desenvolvimento da Sprint, verificando tudo o que foi feito e entregue
+    * Sprint Review: Durante a reunião semanal, o time debate sobre o desenvolvimento da Sprint, verificando tudo o que foi feito e entregue
 
 * O **Extreming Programming** adota abordagens de trabalhos através de programação em pares com foco em desenvolvimento e refatorações de forma a entregar incrementos de produto constantemente.
     * Pair programming: no início das sprints, define-se os pares que irão trabalhar nas issues  definidas para a sprint no [Kanban de GCES](https://github.com/memeLab/Jandig/projects/4).
